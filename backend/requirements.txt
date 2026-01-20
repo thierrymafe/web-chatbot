@@ -1,0 +1,11 @@
+
+
+fastapi
+uvicorn[standard]
+python-multipart
+qdrant-client
+python-docx
+pdfminer.six
+pandas
+openai
+python-dotenv
